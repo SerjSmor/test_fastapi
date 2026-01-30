@@ -1,0 +1,1 @@
+MODEL_PATH = "models/linear_regression_model.pkl"
